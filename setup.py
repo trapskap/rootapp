@@ -133,7 +133,9 @@ jobs:
       - name: Package
         run: rootsdk build package
       - name: Upload
-        if: ${{ secrets.ROOT_AUTH_TOKEN != '' }}
+        env:
+          ROOT_AUTH_TOKEN: ${{ secrets.ROOT_AUTH_TOKEN }}
+        if: env.ROOT_AUTH_TOKEN != ''
         run: rootsdk upload package --file ./rootapp-*.pkg --authToken ${{ secrets.ROOT_AUTH_TOKEN }}
 """
     with open(".github/workflows/deploy.yml", "w") as f:
