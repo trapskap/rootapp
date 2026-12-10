@@ -1,0 +1,215 @@
+﻿2026-12-10T13:05:54.9358622Z Current runner version: '2.338.2'
+2026-12-10T13:05:54.9385423Z ##[group]Runner Image Provisioner
+2026-12-10T13:05:54.9386372Z Hosted Compute Agent
+2026-12-10T13:05:54.9387065Z Version: 20261111.635
+2026-12-10T13:05:54.9387926Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-10T13:05:54.9388695Z Build Date: 2026-11-11T01:49:01Z
+2026-12-10T13:05:54.9389503Z Worker ID: {eb38a54b-de8e-4771-befc-d87cb8a8d798}
+2026-12-10T13:05:54.9390327Z Region: westus
+2026-12-10T13:05:54.9390935Z Cloud: Azure
+2026-12-10T13:05:54.9391494Z ##[endgroup]
+2026-12-10T13:05:54.9393017Z ##[group]Operating System
+2026-12-10T13:05:54.9393779Z Ubuntu
+2026-12-10T13:05:54.9394357Z 26.04.1
+2026-12-10T13:05:54.9394971Z LTS
+2026-12-10T13:05:54.9395562Z ##[endgroup]
+2026-12-10T13:05:54.9396130Z ##[group]Runner Image
+2026-12-10T13:05:54.9396856Z Image: ubuntu-26.04
+2026-12-10T13:05:54.9397447Z Version: 20261129.15.1
+2026-12-10T13:05:54.9399488Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-10T13:05:54.9401066Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-10T13:05:54.9402368Z ##[endgroup]
+2026-12-10T13:05:54.9403614Z ##[group]GITHUB_TOKEN Permissions
+2026-12-10T13:05:54.9405952Z Contents: read
+2026-12-10T13:05:54.9406565Z Metadata: read
+2026-12-10T13:05:54.9407276Z Packages: read
+2026-12-10T13:05:54.9408165Z ##[endgroup]
+2026-12-10T13:05:54.9410781Z Secret source: Actions
+2026-12-10T13:05:54.9411870Z Cache mode: write
+2026-12-10T13:05:54.9412780Z Prepare workflow directory
+2026-12-10T13:05:54.9778988Z Prepare all required actions
+2026-12-10T13:05:54.9854910Z Getting action download info
+2026-12-10T13:05:55.4426736Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-10T13:05:55.5532640Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+2026-12-10T13:05:55.7431876Z Complete job name: deploy
+2026-12-10T13:05:55.8396038Z ##[group]Run actions/checkout@v4
+2026-12-10T13:05:55.8397054Z with:
+2026-12-10T13:05:55.8397568Z   repository: trapskap/rootapp
+2026-12-10T13:05:55.8402209Z   token: ***
+2026-12-10T13:05:55.8402714Z   ssh-strict: true
+2026-12-10T13:05:55.8403219Z   ssh-user: git
+2026-12-10T13:05:55.8403731Z   persist-credentials: true
+2026-12-10T13:05:55.8404288Z   clean: true
+2026-12-10T13:05:55.8404792Z   sparse-checkout-cone-mode: true
+2026-12-10T13:05:55.8405386Z   fetch-depth: 1
+2026-12-10T13:05:55.8405889Z   fetch-tags: false
+2026-12-10T13:05:55.8406394Z   show-progress: true
+2026-12-10T13:05:55.8406917Z   lfs: false
+2026-12-10T13:05:55.8407389Z   submodules: false
+2026-12-10T13:05:55.8408339Z   set-safe-directory: true
+2026-12-10T13:05:55.8409033Z   allow-unsafe-pr-checkout: false
+2026-12-10T13:05:55.8410007Z ##[endgroup]
+2026-12-10T13:05:56.2089439Z Syncing repository: trapskap/rootapp
+2026-12-10T13:05:56.2091886Z ##[group]Getting Git version info
+2026-12-10T13:05:56.2092873Z Working directory is '/home/runner/work/rootapp/rootapp'
+2026-12-10T13:05:56.2095225Z [command]/usr/bin/git version
+2026-12-10T13:05:56.2112825Z git version 2.56.1
+2026-12-10T13:05:56.2136196Z ##[endgroup]
+2026-12-10T13:05:56.2152865Z Temporarily overriding HOME='/home/runner/work/_temp/a79c78fc-79f0-4048-a3ff-3ced4927ab23' before making global git config changes
+2026-12-10T13:05:56.2155504Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-10T13:05:56.2158894Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/rootapp/rootapp
+2026-12-10T13:05:56.2255902Z Deleting the contents of '/home/runner/work/rootapp/rootapp'
+2026-12-10T13:05:56.2262484Z ##[group]Initializing the repository
+2026-12-10T13:05:56.2268890Z [command]/usr/bin/git init /home/runner/work/rootapp/rootapp
+2026-12-10T13:05:56.2410215Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-10T13:05:56.2412310Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-10T13:05:56.2414505Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-10T13:05:56.2416027Z hint: call:
+2026-12-10T13:05:56.2416787Z hint:
+2026-12-10T13:05:56.2417871Z hint: 	git config --global init.defaultBranch <name>
+2026-12-10T13:05:56.2419069Z hint:
+2026-12-10T13:05:56.2420305Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-10T13:05:56.2422123Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-10T13:05:56.2423531Z hint:
+2026-12-10T13:05:56.2424382Z hint: 	git branch -m <name>
+2026-12-10T13:05:56.2425332Z hint:
+2026-12-10T13:05:56.2426464Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-10T13:05:56.2429466Z Initialized empty Git repository in /home/runner/work/rootapp/rootapp/.git/
+2026-12-10T13:05:56.2442058Z [command]/usr/bin/git remote add origin https://github.com/trapskap/rootapp
+2026-12-10T13:05:56.2528965Z ##[endgroup]
+2026-12-10T13:05:56.2531262Z ##[group]Disabling automatic garbage collection
+2026-12-10T13:05:56.2541183Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-10T13:05:56.2623449Z ##[endgroup]
+2026-12-10T13:05:56.2624955Z ##[group]Setting up auth
+2026-12-10T13:05:56.2626383Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-10T13:05:56.2676725Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-10T13:05:56.3265535Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-10T13:05:56.3306800Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-10T13:05:56.3623177Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-10T13:05:56.3663778Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-10T13:05:56.3965387Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-10T13:05:56.4014725Z ##[endgroup]
+2026-12-10T13:05:56.4016122Z ##[group]Fetching the repository
+2026-12-10T13:05:56.4025929Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +5456904dca04d28f44a9060b14312e036975f01a:refs/remotes/origin/main
+2026-12-10T13:05:56.7682914Z From https://github.com/trapskap/rootapp
+2026-12-10T13:05:56.7695714Z  * [new ref]         5456904dca04d28f44a9060b14312e036975f01a -> origin/main
+2026-12-10T13:05:56.7706515Z ##[endgroup]
+2026-12-10T13:05:56.7708620Z ##[group]Determining the checkout info
+2026-12-10T13:05:56.7711277Z ##[endgroup]
+2026-12-10T13:05:56.7713076Z [command]/usr/bin/git sparse-checkout disable
+2026-12-10T13:05:56.7758366Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-10T13:05:56.7791279Z ##[group]Checking out the ref
+2026-12-10T13:05:56.7795577Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-10T13:05:56.7873529Z Switched to a new branch 'main'
+2026-12-10T13:05:56.7882452Z branch 'main' set up to track 'origin/main'.
+2026-12-10T13:05:56.7892239Z ##[endgroup]
+2026-12-10T13:05:56.7944493Z [command]/usr/bin/git log -1 --format=%H
+2026-12-10T13:05:56.7974319Z 5456904dca04d28f44a9060b14312e036975f01a
+2026-12-10T13:05:56.8413119Z ##[group]Run actions/setup-node@v4
+2026-12-10T13:05:56.8414436Z with:
+2026-12-10T13:05:56.8415369Z   node-version: 24
+2026-12-10T13:05:56.8416400Z   always-auth: false
+2026-12-10T13:05:56.8417446Z   check-latest: false
+2026-12-10T13:05:56.8428041Z   token: ***
+2026-12-10T13:05:56.8429017Z ##[endgroup]
+2026-12-10T13:05:57.0199866Z Found in cache @ /opt/hostedtoolcache/node/24.22.3/x64
+2026-12-10T13:05:57.0203994Z (node:2369) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-10T13:05:57.0207489Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-10T13:05:57.0210362Z ##[group]Environment details
+2026-12-10T13:06:00.2326371Z node: v24.22.3
+2026-12-10T13:06:00.2327121Z npm: 11.19.1
+2026-12-10T13:06:00.2327566Z yarn: 1.22.22
+2026-12-10T13:06:00.2329047Z ##[endgroup]
+2026-12-10T13:06:00.2531711Z ##[group]Run npm install
+2026-12-10T13:06:00.2532133Z [36;1mnpm install[0m
+2026-12-10T13:06:00.2636119Z shell: /usr/bin/bash -e {0}
+2026-12-10T13:06:00.2636591Z ##[endgroup]
+2026-12-10T13:06:07.9993881Z npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+2026-12-10T13:06:08.2922038Z npm warn deprecated @npmcli/move-file@1.1.2: This functionality has been moved to @npmcli/fs
+2026-12-10T13:06:08.4567991Z npm warn deprecated npmlog@6.0.2: This package is no longer supported.
+2026-12-10T13:06:08.5073080Z npm warn deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+2026-12-10T13:06:08.6440161Z npm warn deprecated are-we-there-yet@3.0.1: This package is no longer supported.
+2026-12-10T13:06:08.7370823Z npm warn deprecated prebuild-install@7.1.3: No longer maintained. Please contact the author of the relevant native addon; alternatives are available.
+2026-12-10T13:06:08.9534408Z npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+2026-12-10T13:06:08.9963846Z npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+2026-12-10T13:06:08.9991084Z npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+2026-12-10T13:06:09.2625123Z npm warn deprecated gauge@4.0.4: This package is no longer supported.
+2026-12-10T13:06:09.3670163Z npm warn deprecated tar@6.2.1: Old versions of tar are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+2026-12-10T13:06:09.3700384Z npm warn deprecated tar@6.2.1: Old versions of tar are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+2026-12-10T13:06:09.3738891Z npm warn deprecated tar@6.2.1: Old versions of tar are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+2026-12-10T13:06:09.8206863Z npm warn deprecated glob@11.1.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+2026-12-10T13:06:09.8820913Z npm warn deprecated uuid@10.0.0: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
+2026-12-10T13:06:12.0270567Z 
+2026-12-10T13:06:12.0272938Z added 306 packages, and audited 307 packages in 12s
+2026-12-10T13:06:12.0273929Z 
+2026-12-10T13:06:12.0274455Z 45 packages are looking for funding
+2026-12-10T13:06:12.0275093Z   run `npm fund` for details
+2026-12-10T13:06:12.0406707Z 
+2026-12-10T13:06:12.0408064Z 14 vulnerabilities (2 low, 7 moderate, 4 high, 1 critical)
+2026-12-10T13:06:12.0408712Z 
+2026-12-10T13:06:12.0409833Z To address issues that do not require attention, run:
+2026-12-10T13:06:12.0411126Z   npm audit fix
+2026-12-10T13:06:12.0411452Z 
+2026-12-10T13:06:12.0411871Z Some issues need review, and may require choosing
+2026-12-10T13:06:12.0412567Z a different dependency.
+2026-12-10T13:06:12.0412880Z 
+2026-12-10T13:06:12.0413140Z Run `npm audit` for details.
+2026-12-10T13:06:12.0422661Z npm warn install-scripts 4 packages have install scripts not yet covered by allowScripts:
+2026-12-10T13:06:12.0424477Z npm warn install-scripts   @rootsdk/dev-tools@0.25.0 (postinstall: node ./post-install/push-installer.js)
+2026-12-10T13:06:12.0426235Z npm warn install-scripts   protobufjs@7.6.6 (postinstall: node scripts/postinstall)
+2026-12-10T13:06:12.0427972Z npm warn install-scripts   utf-8-validate@6.1.0 (install: node-gyp-build)
+2026-12-10T13:06:12.0429605Z npm warn install-scripts   sqlite3@5.1.7 (install: prebuild-install -r napi || node-gyp rebuild)
+2026-12-10T13:06:12.0430846Z npm warn install-scripts
+2026-12-10T13:06:12.0436112Z npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+2026-12-10T13:06:12.1181391Z ##[group]Run npm run build
+2026-12-10T13:06:12.1181753Z [36;1mnpm run build[0m
+2026-12-10T13:06:12.1215047Z shell: /usr/bin/bash -e {0}
+2026-12-10T13:06:12.1215386Z ##[endgroup]
+2026-12-10T13:06:12.2365173Z 
+2026-12-10T13:06:12.2365782Z > @mybot/bot@1.0.0 build
+2026-12-10T13:06:12.2366280Z > tsc
+2026-12-10T13:06:12.2366491Z 
+2026-12-10T13:06:14.8488983Z ##[group]Run npm install -g @rootsdk/dev-tools
+2026-12-10T13:06:14.8489508Z [36;1mnpm install -g @rootsdk/dev-tools[0m
+2026-12-10T13:06:14.8523052Z shell: /usr/bin/bash -e {0}
+2026-12-10T13:06:14.8523392Z ##[endgroup]
+2026-12-10T13:06:17.5786099Z npm warn deprecated glob@11.1.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+2026-12-10T13:06:18.4300225Z 
+2026-12-10T13:06:18.4300937Z added 154 packages in 4s
+2026-12-10T13:06:18.4301353Z 
+2026-12-10T13:06:18.4302088Z 29 packages are looking for funding
+2026-12-10T13:06:18.4309233Z   run `npm fund` for details
+2026-12-10T13:06:18.4319561Z npm warn install-scripts 3 packages have install scripts not yet covered by allowScripts:
+2026-12-10T13:06:18.4321785Z npm warn install-scripts   @rootsdk/dev-tools@0.25.0 (postinstall: node ./post-install/push-installer.js)
+2026-12-10T13:06:18.4323114Z npm warn install-scripts   protobufjs@7.6.6 (postinstall: node scripts/postinstall)
+2026-12-10T13:06:18.4324119Z npm warn install-scripts   utf-8-validate@6.1.0 (install: node-gyp-build)
+2026-12-10T13:06:18.4324754Z npm warn install-scripts
+2026-12-10T13:06:18.4326580Z npm warn install-scripts Run `npm install -g --allow-scripts=@rootsdk/dev-tools,protobufjs,utf-8-validate` to allow these scripts once, or `npm config set allow-scripts=@rootsdk/dev-tools,protobufjs,utf-8-validate --location=user` to allow them for all global installs.
+2026-12-10T13:06:18.4826627Z ##[group]Run rootsdk build package
+2026-12-10T13:06:18.4827194Z [36;1mrootsdk build package[0m
+2026-12-10T13:06:18.4880036Z shell: /usr/bin/bash -e {0}
+2026-12-10T13:06:18.4880514Z ##[endgroup]
+2026-12-10T13:06:18.5398251Z rootsdk-package
+2026-12-10T13:06:18.8894913Z /home/runner/work/rootapp/rootapp/node_modules/@rootsdk/dev-tools/publish/bin/RootApp.AppSdk.Publish.Console package
+2026-12-10T13:06:18.9319540Z Adding console logger provider for Root AppSdk Publish Console...
+2026-12-10T13:06:18.9409994Z CI App Publishing CLI
+2026-12-10T13:06:18.9410535Z args: package
+2026-12-10T13:06:18.9493422Z Validating app id: your-bot-id
+2026-12-10T13:06:18.9495630Z Manifest validation error: The id 'your-bot-id' in root-manifest.json is not an App ID. Copy the App ID from your app in the Developer Portal into root-manifest.json, then build the package again.
+2026-12-10T13:06:18.9788425Z ##[error]Process completed with exit code 1.
+2026-12-10T13:06:18.9955840Z Post job cleanup.
+2026-12-10T13:06:19.0880731Z [command]/usr/bin/git version
+2026-12-10T13:06:19.0933902Z git version 2.56.1
+2026-12-10T13:06:19.0977103Z Temporarily overriding HOME='/home/runner/work/_temp/79be7016-e773-4656-a0cb-799cac73675d' before making global git config changes
+2026-12-10T13:06:19.0978908Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-10T13:06:19.0982992Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/rootapp/rootapp
+2026-12-10T13:06:19.1033038Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-10T13:06:19.1079566Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-10T13:06:19.1421359Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-10T13:06:19.1466346Z http.https://github.com/.extraheader
+2026-12-10T13:06:19.1480274Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-10T13:06:19.1529102Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-10T13:06:19.1903804Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-10T13:06:19.1950197Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-10T13:06:19.2400131Z Cleaning up orphan processes
+2026-12-10T13:06:19.2955901Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -1,11 +1,15 @@
 {
-  "id": "your-bot-id",
-  "version": "1.0.0",
+  "id": "ADL8LoUGgwmhyaSNaz71qQ",
+  "version": "1.1.0",
   "package": {
     "server": {
       "launch": "dist/main.js",
-      "deploy": ["dist"],
-      "nodeModules": ["node_modules"]
+      "deploy": [
+        "dist"
+      ],
+      "nodeModules": [
+        "node_modules"
+      ]
     }
   }
 }

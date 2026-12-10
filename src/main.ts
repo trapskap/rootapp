@@ -1,8 +1,24 @@
-import { rootServer, RootBotStartState } from "@rootsdk/server-bot";
-import { initializeExample } from "./example"; // TODO: remove this line when you no longer need the example code
+import {
+  rootServer,
+  RootBotStartState,
+  ChannelMessageEvent,
+  ChannelMessageCreatedEvent,
+  ChannelMessageCreateRequest,
+} from "@rootsdk/server-bot";
 
 async function onStarting(state: RootBotStartState) {
-  initializeExample(); // TODO: remove this line when you no longer need the example code
+  console.log("Bot starting...");
+
+  rootServer.community.channelMessages.on(
+    ChannelMessageEvent.ChannelMessageCreated,
+    async (evt: ChannelMessageCreatedEvent) => {
+      const request: ChannelMessageCreateRequest = {
+        channelId: evt.channelId,
+        content: "hi",
+      };
+      await rootServer.community.channelMessages.create(request);
+    }
+  );
 }
 
 (async () => {
