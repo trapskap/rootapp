@@ -1,0 +1,20 @@
+name: Deploy Root Bot
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install
+      - run: npm run build
+      - run: npm install -g @rootsdk/dev-tools
+      - run: rootsdk build package
+      - name: Upload
+        if: ${{ secrets.ROOT_AUTH_TOKEN != '' }}
+        run: rootsdk upload package --file ./rootapp-*.pkg --authToken ${{ secrets.ROOT_AUTH_TOKEN }}
