@@ -11,10 +11,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - run: npm install
-      - run: npm run build
-      - run: npm install -g @rootsdk/dev-tools
-      - run: rootsdk build package
+      - name: Install deps
+        run: npm install
+      - name: Build
+        run: npm run build
+      - name: Install Root SDK
+        run: npm install -g @rootsdk/dev-tools
+      - name: Package
+        run: rootsdk build package
       - name: Upload
         if: ${{ secrets.ROOT_AUTH_TOKEN != '' }}
         run: rootsdk upload package --file ./rootapp-*.pkg --authToken ${{ secrets.ROOT_AUTH_TOKEN }}
